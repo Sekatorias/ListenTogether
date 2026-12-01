@@ -1,9 +1,0 @@
-services:
-  - type: web
-    name: listen-together-relay
-    runtime: docker
-    plan: free
-    rootDir: server
-    dockerfilePath: ./Dockerfile
-    dockerContext: .
-    healthCheckPath: /health
